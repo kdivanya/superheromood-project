@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">superheroapi.com</domain>
+        <domain includeSubdomains="true">www.superherodb.com</domain>
+        <domain includeSubdomains="true">www.its.ac.id</domain>
+    </domain-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

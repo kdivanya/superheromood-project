@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "92933967663",
+    "firebase_url": "https://superheromoods-default-rtdb.firebaseio.com",
+    "project_id": "superheromoods",
+    "storage_bucket": "superheromoods.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92933967663:android:69139a7b489304feaddbda",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0IzM-D-HKzrXPPU3OFKdb9m3tDR_ntDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

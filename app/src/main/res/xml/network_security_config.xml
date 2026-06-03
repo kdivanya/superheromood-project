@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Izinkan semua HTTPS secara default (aman) -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- Izinkan HTTP hanya untuk domain-domain ini (fallback jika URL masih HTTP) -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">superheroapi.com</domain>
+        <domain includeSubdomains="true">superherodb.com</domain>
+        <domain includeSubdomains="true">www.superherodb.com</domain>
+        <domain includeSubdomains="true">www.its.ac.id</domain>
+        <domain includeSubdomains="true">its.ac.id</domain>
+    </domain-config>
+</network-security-config>
